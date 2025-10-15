@@ -16,38 +16,37 @@ Setup
 Now you're ready! Hit new file and select Jupyter notebook (.ipynb) and let's move onto some coding.
 ### Printing 
 Printing does exactly what it seems. It takes whaever you want and puts it onto your screen (terminal). The syntax (the grammar of our langauge) is:
-> print("Hello World!")
+>     print("Hello World!")
 
 with everything between the quotation marks being printed to the screen. 
 As a result, our output from the above code would be
-> Hello World
+>     Hello World
 
 This (in Python) also adds a new line, which means that for every print, it'll move to a new line. Let's take the code
-> print("Hello")
+>     print("Hello")
 
-> print("World!)
+>     print("World!)
 
 would print
-> Hello
+>     Hello
 
-> World!
+>     World!
 
 Now you try to have your code print out the following 
-><(o_o)>
+>     <(o_o)>
 
 and (keep reading after trying this one)
-> \o/
+>     \o/
 
->   |
+>      |
 
-> /  \
+>     /  \
 
 You'll notice that your code "throws an error". Your compiler (the thing running the code) is telling you that your grammar is wrong and it doesn't understand. This is due to something called escape sequences.
 
 **Escape Sequences**: Special character combinations that tell your code you want it to do something *special*. Let's go way back to the second thing we printed
-> Hello
-
-> World!
+>     Hello
+>     World!
 
 How might we be able to accomplish this using a single print statement? This is where escape sequences come in! We can tell the computer that after Hello, we want a new line before printing World! We do this through the following:
 >print("Hello\nWorld!")
@@ -70,7 +69,7 @@ Can you spot the error in the code? Take a moment to look and really try to see 
 If you've found it (or given up), the compiler tells us the following immediately:
 >     Cell In1, line 1 
 >     print("\\") 
->         ^ 
+>             ^ 
 
 >SyntaxError: unterminated string literal (detected at line 1)
 
