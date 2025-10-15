@@ -4,8 +4,9 @@ On the righthand side, you'll see the modules to read through and some projects 
 ## On Google and Generative AIs 
 If you're stuck on a project, I'd first give some time to think it through before using Google. Googling is a powerful skillset for any programmer, though early reliance on it will hurt you in the long run. The same can be said about ChatGPT and other generative AI. These are powerful TOOLS, not pure solutions. They should be used to increase the efficiency of your workflow, not become your entire workflow. Avoid these (for now) until you have some understanding under your belt (or use them sparingly for explanation purposes). We WILL have a unit near the end to explain how these language models work so stay tuned for that
 
-## Syllabus
+## Syllabus and Projects
 - Setup and Printing
+- - test
 - Math
 - Variables and Data Types
 - Conditionals
