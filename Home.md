@@ -6,9 +6,8 @@ If you're stuck on a project, I'd first give some time to think it through befor
 
 ## Syllabus and Projects
 - Setup and Printing
- - Projects:
-  - Animal Drawing
-  - House Drawing
+ - Animal Drawing
+ - House Drawing
 - Math
 - Variables and Data Types
 - Conditionals
