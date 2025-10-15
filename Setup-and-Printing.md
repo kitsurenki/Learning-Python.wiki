@@ -68,6 +68,9 @@ Errors are normal to get, though it's important that we learn to interpret them 
 Can you spot the error in the code? Take a moment to look and really try to see what is incorrect and we'll see what the compiler tells us.
 
 If you've found it (or given up), the compiler tells us the following immediately:
+'''(python)
+print("Hello")
+'''
 >Cell In1, line 1 
 
 >print("\\") 
