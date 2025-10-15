@@ -24,12 +24,10 @@ As a result, our output from the above code would be
 
 This (in Python) also adds a new line, which means that for every print, it'll move to a new line. Let's take the code
 >     print("Hello")
-
 >     print("World!)
 
 would print
 >     Hello
-
 >     World!
 
 Now you try to have your code print out the following 
@@ -37,9 +35,7 @@ Now you try to have your code print out the following
 
 and (keep reading after trying this one)
 >     \o/
-
 >      |
-
 >     /  \
 
 You'll notice that your code "throws an error". Your compiler (the thing running the code) is telling you that your grammar is wrong and it doesn't understand. This is due to something called escape sequences.
@@ -62,7 +58,7 @@ Now for some more complex projects to start fiddling with, try to only use lette
 
 **Errors:**
 Errors are normal to get, though it's important that we learn to interpret them for the future. This won't be something accomplished at once, but instead over your entire experience while coding. VScode is prett alright at pointing you into the right direction of the problem as shown below when I tell the computer to run the following:
->print("\\")
+>     print("\\")
 
 Can you spot the error in the code? Take a moment to look and really try to see what is incorrect and we'll see what the compiler tells us.
 
