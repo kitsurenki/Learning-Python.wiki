@@ -9,8 +9,10 @@ If you're stuck on a project, I'd first give some time to think it through befor
   - Animal Drawing
   - House Drawing
 - Math
-  - 4 function maths
+  - 4 Function maths
   - Derivatives (scary)
 - Variables and Data Types
+  - 4 Function Maths (again)
+  - Derivatives (not as scary this time)
 - Conditionals
 - 
