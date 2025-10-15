@@ -24,10 +24,12 @@ As a result, our output from the above code would be
 
 This (in Python) also adds a new line, which means that for every print, it'll move to a new line. Let's take the code
 > print("Hello")
+
 > print("World!)
 
 would print
 > Hello
+
 > World!
 
 Now you try to have your code print out the following 
@@ -44,6 +46,7 @@ You'll notice that your code "throws an error". Your compiler (the thing running
 
 **Escape Sequences**: Special character combinations that tell your code you want it to do something *special*. Let's go way back to the second thing we printed
 > Hello
+
 > World!
 
 How might we be able to accomplish this using a single print statement? This is where escape sequences come in! We can tell the computer that after Hello, we want a new line before printing World! We do this through the following:
@@ -66,7 +69,9 @@ Can you spot the error in the code? Take a moment to look and really try to see 
 
 If you've found it (or given up), the compiler tells us the following immediately:
 >Cell In1, line 1 
+
 >print("\\") 
+
 >         ^ 
 >SyntaxError: unterminated string literal (detected at line 1)
 
