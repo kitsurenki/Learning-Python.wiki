@@ -73,6 +73,7 @@ If you've found it (or given up), the compiler tells us the following immediatel
 >print("\\") 
 
 >         ^ 
+
 >SyntaxError: unterminated string literal (detected at line 1)
 
 It tells you plainly that the error lies in your print statement and the character likely causing the problem too! Correct this issue and we'll continue onto the next unit.
