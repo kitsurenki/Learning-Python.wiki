@@ -34,8 +34,8 @@ Now you try to have your code print out the following
 ><(o_o)>
 
 and (keep reading after trying this one)
-> \o/
->   |
+> \o/\n
+>   |\n
 > /  \
 
 You'll notice that your code "throws an error". Your compiler (the thing running the code) is telling you that your grammar is wrong and it doesn't understand. This is due to something called escape sequences.
