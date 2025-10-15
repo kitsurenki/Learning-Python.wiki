@@ -69,9 +69,7 @@ Can you spot the error in the code? Take a moment to look and really try to see 
 
 If you've found it (or given up), the compiler tells us the following immediately:
 >     Cell In1, line 1 
-
 >     print("\\") 
-
 >         ^ 
 
 >SyntaxError: unterminated string literal (detected at line 1)
